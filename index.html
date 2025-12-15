@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>HerbaFresh | Starting Business Marketing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Starting Business Marketing - HerbaFresh</h2>
+</header>
+
+<!-- HALAMAN LOGIN -->
+<div class="container login-box" id="loginPage">
+    <div class="card">
+        <h3>Login Admin</h3>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p id="loginError" class="error"></p>
+    </div>
+</div>
+
+<!-- HALAMAN UTAMA -->
+<div class="container hidden" id="homePage">
+
+    <div class="card">
+        <h3>Tentang Produk</h3>
+        <p>
+            <b>HerbaFresh</b> adalah minuman herbal alami yang membantu menjaga
+            kesehatan dan kesegaran tubuh. Produk ini dipasarkan secara digital
+            untuk menjangkau konsumen lebih luas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Upload Gambar Produk HerbaFresh</h3>
+        <input type="file" id="imageInput" accept="image/*">
+        <button onclick="uploadImage()">Upload Produk</button>
+        <div id="productGallery"></div>
+    </div>
+
+    <button onclick="logout()" class="logout">Logout</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
